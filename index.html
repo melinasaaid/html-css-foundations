@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Document metadata helps browsers and assistive technology interpret the page. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A curated collection of HTML and CSS learning projects.">
+  <title>HTML &amp; CSS Foundations</title>
+  <link rel="stylesheet" href="styles/shared.css">
+  <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+  <!-- The header gives the project a consistent identity and navigation. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="HTML and CSS Foundations home">Markup<span>Lab</span></a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#principles">Principles</a></nav>
+  </header>
+
+  <main>
+    <!-- Hero section introduces the purpose of this learning repository. -->
+    <section class="hero">
+      <p class="eyebrow">FRONT-END FOUNDATIONS</p>
+      <h1>Learning the structure and style of the web.</h1>
+      <p class="hero-copy">Small, focused exercises for writing semantic HTML and building responsive, accessible interfaces with CSS.</p>
+      <a class="button-link" href="#projects">Explore the exercises</a>
+    </section>
+
+    <!-- Each project card links to a separate exercise page. -->
+    <section id="projects" class="section-block">
+      <div class="section-heading"><p class="eyebrow">PRACTICE PROJECTS</p><h2>Three areas of practice</h2></div>
+      <div class="project-grid">
+        <article class="project-card"><span class="project-number">01</span><h3>Semantic profile</h3><p>Practise headings, landmarks, links, lists and meaningful document structure.</p><a href="pages/profile-card.html">Open exercise <span aria-hidden="true">→</span></a></article>
+        <article class="project-card"><span class="project-number">02</span><h3>Accessible form</h3><p>Use labels, appropriate input types, required fields and browser validation.</p><a href="pages/form-practice.html">Open exercise <span aria-hidden="true">→</span></a></article>
+        <article class="project-card"><span class="project-number">03</span><h3>Responsive layout lab</h3><p>Compare CSS Grid and Flexbox and see how layouts adapt to smaller screens.</p><a href="pages/layout-lab.html">Open exercise <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+
+    <!-- A concise list makes the skills demonstrated by this repository explicit. -->
+    <section id="principles" class="principles section-block">
+      <p class="eyebrow">DESIGN PRINCIPLES</p><h2>Good interfaces start with good foundations.</h2>
+      <ul><li>Semantic HTML before decorative styling.</li><li>Mobile-friendly layouts using flexible units.</li><li>Keyboard-visible focus and accessible form labels.</li><li>Reusable CSS variables and consistent spacing.</li></ul>
+    </section>
+  </main>
+  <footer class="site-footer">Built as an independent HTML and CSS learning portfolio.</footer>
+</body>
+</html>
