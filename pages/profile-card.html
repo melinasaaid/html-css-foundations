@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Character encoding and viewport make the page work across devices. -->
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semantic Profile Exercise</title><link rel="stylesheet" href="../styles/shared.css"><link rel="stylesheet" href="../styles/exercises.css">
+</head>
+<body>
+  <!-- A simple header provides a clear route back to the exercise directory. -->
+  <header class="site-header"><a class="brand" href="../index.html">Markup<span>Lab</span></a><nav aria-label="Breadcrumb"><a href="../index.html">All exercises</a></nav></header>
+  <main class="exercise-main">
+    <p class="eyebrow">EXERCISE 01 · HTML STRUCTURE</p><h1>Semantic profile card</h1>
+    <p class="intro">This page uses meaningful HTML elements so that the content has structure even before CSS is applied.</p>
+    <!-- article is suitable for a self-contained profile that could stand alone. -->
+    <article class="profile-card">
+      <div class="avatar" aria-hidden="true">CS</div>
+      <div><p class="eyebrow">COMPUTER SCIENCE STUDENT</p><h2>Curious builder</h2><p>Interested in software development, algorithms and practical uses of technology.</p>
+        <!-- A list groups related interests and is easier to scan than a long sentence. -->
+        <h3>Current interests</h3><ul><li>JavaScript and front-end engineering</li><li>Algorithms and data structures</li><li>Learning Python and machine learning</li></ul>
+        <p><a href="../index.html">Return to the project directory</a></p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

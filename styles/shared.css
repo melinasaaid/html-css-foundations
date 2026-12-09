@@ -1,0 +1,122 @@
+/* Shared design tokens keep colour, spacing and typography consistent. */
+/* Design tokens: update these variables to change the visual theme consistently. */
+:root {
+  --ink:#202b35;
+  --muted:#65717d;
+  --paper:#f6f8fa;
+  --surface:#fff;
+  --line:#e1e7ec;
+  --accent:#286b62;
+  --accent-dark:#1c514b;
+  --soft:#e8f2ef;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(24,43,54,.07)
+}
+/* A predictable box model prevents padding from unexpectedly changing widths. */
+/* Global reset: use border-box sizing to make layout dimensions predictable. */
+* {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth
+}
+/* Page-level background, typography and layout defaults. */
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+}
+a {
+  color:var(--accent);
+  text-underline-offset:4px
+}
+a:hover {
+  color:var(--accent-dark)
+}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible {
+  outline:3px solid #e5a93d;
+  outline-offset:3px
+}
+/* Shared header and navigation layout. */
+.site-header {
+  max-width:1120px;
+  margin:auto;
+  padding:22px 28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px
+}
+.brand {
+  font-size:1.15rem;
+  font-weight:800;
+  letter-spacing:-.04em;
+  text-decoration:none;
+  color:var(--ink)
+}
+.brand span {
+  color:var(--accent)
+}
+.site-header nav {
+  display:flex;
+  gap:22px
+}
+.site-header nav a {
+  text-decoration:none;
+  font-size:.94rem;
+  font-weight:650
+}
+main {
+  max-width:1120px;
+  margin:auto;
+  padding:0 28px 64px
+}
+.section-block {
+  margin-top:76px
+}
+.eyebrow {
+  font-size:.73rem;
+  letter-spacing:.16em;
+  font-weight:800;
+  color:var(--accent)
+}
+h1,h2,h3,p {
+  margin-top:0
+}
+h1,h2,h3 {
+  line-height:1.15;
+  letter-spacing:-.035em
+}
+.button-link {
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:999px;
+  background:var(--accent);
+  color:#fff;
+  text-decoration:none;
+  font-weight:700
+}
+.button-link:hover {
+  background:var(--accent-dark);
+  color:#fff
+}
+.site-footer {
+  border-top:1px solid var(--line);
+  padding:24px;
+  text-align:center;
+  color:var(--muted);
+  font-size:.88rem
+}
+@media(max-width:620px) {
+    /* Shared header and navigation layout. */
+  .site-header {
+    padding:18px 20px
+  }
+  main {
+    padding:0 20px 48px
+  }
+  .site-header nav {
+    gap:14px
+  }
+}

@@ -1,0 +1,116 @@
+/* Shared layout for the individual HTML/CSS practice pages. */
+.exercise-main {
+  max-width:850px;
+  padding-top:44px
+}
+.exercise-main h1 {
+  font-size:clamp(2.4rem,6vw,4rem);
+  margin-bottom:12px
+}
+.intro {
+  max-width:680px;
+  color:var(--muted);
+  font-size:1.08rem;
+  margin-bottom:32px
+}
+.profile-card,.form-card,.demo-section {
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow);
+  margin:24px 0
+}
+.profile-card {
+  display:grid;
+  grid-template-columns:100px 1fr;
+  gap:26px
+}
+.avatar {
+  width:88px;
+  height:88px;
+  border-radius:24px;
+  background:var(--soft);
+  display:grid;
+  place-items:center;
+  color:var(--accent);
+  font-weight:850;
+  font-size:1.7rem
+}
+.profile-card h2,.demo-section h2 {
+  margin-bottom:10px
+}
+.profile-card p,.profile-card li {
+  color:var(--muted)
+}
+/* Form controls are spaced as labelled field groups. */
+.field {
+  display:grid;
+  gap:7px;
+  margin-bottom:18px
+}
+.field label {
+  font-weight:700
+}
+.field input,.field select,.field textarea {
+  width:100%;
+  padding:12px 13px;
+  border:1px solid #cbd5dc;
+  border-radius:10px;
+  font:inherit;
+  color:var(--ink);
+  background:#fff
+}
+.field textarea {
+  resize:vertical
+}
+.form-card .button-link {
+  border:0;
+  cursor:pointer;
+  font:inherit
+}
+.form-note {
+  margin:14px 0 0;
+  color:var(--muted);
+  font-size:.85rem
+}
+/* Flexbox demonstration: items flow along a row and wrap when needed. */
+.flex-demo {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap
+}
+.flex-demo a {
+  padding:10px 14px;
+  background:var(--soft);
+  border-radius:9px;
+  text-decoration:none;
+  font-weight:700
+}
+/* Grid demonstration: cards form responsive columns. */
+.grid-demo {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px
+}
+.grid-demo article {
+  padding:18px;
+  background:var(--soft);
+  border-radius:12px
+}
+.grid-demo p {
+  color:var(--muted);
+  margin-bottom:0
+}
+@media(max-width:620px) {
+  .profile-card {
+    grid-template-columns:1fr
+  }
+    /* Grid demonstration: cards form responsive columns. */
+  .grid-demo {
+    grid-template-columns:1fr
+  }
+  .profile-card,.form-card,.demo-section {
+    padding:22px
+  }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Metadata ensures readable rendering on phones and desktop browsers. -->
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Form Exercise</title><link rel="stylesheet" href="../styles/shared.css"><link rel="stylesheet" href="../styles/exercises.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../index.html">Markup<span>Lab</span></a><nav aria-label="Breadcrumb"><a href="../index.html">All exercises</a></nav></header>
+  <main class="exercise-main">
+    <p class="eyebrow">EXERCISE 02 · FORMS</p><h1>Accessible contact form</h1>
+    <p class="intro">Labels are explicitly connected to their fields. Required fields use native browser validation.</p>
+    <!-- The form demonstrates semantic labels and browser-provided validation. -->
+    <form id="practice-form" class="form-card">
+      <div class="field"><label for="full-name">Full name</label><input id="full-name" name="name" autocomplete="name" required minlength="2" placeholder="Your name"></div>
+      <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com"></div>
+      <div class="field"><label for="topic">Topic</label><select id="topic" name="topic"><option value="general">General question</option><option value="feedback">Website feedback</option><option value="collaboration">Project collaboration</option></select></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write a short message..."></textarea></div>
+      <button class="button-link" type="submit">Validate form</button>
+      <p id="form-feedback" class="form-note" role="status" aria-live="polite">Practice form only: it does not send or store your information.</p>
+    </form>
+  </main>
+  <script src="../scripts/form-practice.js" defer></script>
+</body>
+</html>

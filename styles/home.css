@@ -1,0 +1,87 @@
+/* Home-page styles are kept separate from the shared site-wide rules. */
+/* Introductory hero section on the project directory. */
+.hero {
+  padding:76px 0 50px;
+  max-width:760px
+}
+.hero h1 {
+  font-size:clamp(2.5rem,7vw,5rem);
+  max-width:720px;
+  margin-bottom:20px
+}
+.hero-copy {
+  font-size:1.15rem;
+  color:var(--muted);
+  max-width:640px;
+  margin-bottom:28px
+}
+.section-heading {
+  margin-bottom:22px
+}
+.section-heading h2,.principles h2 {
+  font-size:clamp(1.8rem,4vw,2.6rem);
+  margin-bottom:0
+}
+/* Responsive project cards use CSS Grid. */
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px
+}
+.project-card {
+  padding:26px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  min-height:245px;
+  display:flex;
+  flex-direction:column
+}
+.project-number {
+  font-size:.8rem;
+  font-weight:800;
+  color:var(--accent);
+  letter-spacing:.1em
+}
+.project-card h3 {
+  font-size:1.35rem;
+  margin:24px 0 10px
+}
+.project-card p {
+  color:var(--muted);
+  font-size:.95rem
+}
+.project-card a {
+  margin-top:auto;
+  font-weight:750;
+  text-decoration:none
+}
+.principles {
+  background:var(--soft);
+  padding:34px;
+  border-radius:var(--radius)
+}
+.principles ul {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  padding-left:20px;
+  margin:24px 0 0
+}
+@media(max-width:760px) {
+    /* Responsive project cards use CSS Grid. */
+  .project-grid {
+    grid-template-columns:1fr
+  }
+  .project-card {
+    min-height:0
+  }
+  .principles ul {
+    grid-template-columns:1fr
+  }
+    /* Introductory hero section on the project directory. */
+  .hero {
+    padding-top:52px
+  }
+}
